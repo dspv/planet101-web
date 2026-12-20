@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-19T08:47:29Z",
+  "generatedAt": "2026-12-20T08:53:04Z",
   "exoplanetCount": {
     "value": 6488,
-    "fetchedAt": "2026-12-19T08:47:30Z"
+    "fetchedAt": "2026-12-20T08:53:05Z"
   },
   "distances": {
     "europa": {
-      "au": 4.76079506,
-      "lightSeconds": 2375.661,
-      "fetchedAt": "2026-12-19T08:47:35Z"
+      "au": 4.7541255,
+      "lightSeconds": 2372.332,
+      "fetchedAt": "2026-12-20T08:53:09Z"
     },
     "jupiter": {
-      "au": 4.76474725,
-      "lightSeconds": 2377.633,
-      "fetchedAt": "2026-12-19T08:47:34Z"
+      "au": 4.75122173,
+      "lightSeconds": 2370.883,
+      "fetchedAt": "2026-12-20T08:53:08Z"
     },
     "mars": {
-      "au": 1.01805812,
-      "lightSeconds": 508.016,
-      "fetchedAt": "2026-12-19T08:47:33Z"
+      "au": 1.00952988,
+      "lightSeconds": 503.76,
+      "fetchedAt": "2026-12-20T08:53:08Z"
     },
     "mercury": {
-      "au": 1.42069857,
-      "lightSeconds": 708.936,
-      "fetchedAt": "2026-12-19T08:47:32Z"
+      "au": 1.42554751,
+      "lightSeconds": 711.355,
+      "fetchedAt": "2026-12-20T08:53:06Z"
     },
     "moon": {
-      "au": 0.00251997,
-      "lightSeconds": 1.257,
-      "fetchedAt": "2026-12-19T08:47:33Z"
+      "au": 0.00247801,
+      "lightSeconds": 1.237,
+      "fetchedAt": "2026-12-20T08:53:07Z"
     },
     "pluto": {
-      "au": 36.44872006,
-      "lightSeconds": 18188.094,
-      "fetchedAt": "2026-12-19T08:47:36Z"
+      "au": 36.45960536,
+      "lightSeconds": 18193.525,
+      "fetchedAt": "2026-12-20T08:53:10Z"
     },
     "titan": {
-      "au": 9.18883296,
-      "lightSeconds": 4585.274,
-      "fetchedAt": "2026-12-19T08:47:35Z"
+      "au": 9.20416133,
+      "lightSeconds": 4592.923,
+      "fetchedAt": "2026-12-20T08:53:10Z"
     },
     "venus": {
-      "au": 0.55801526,
-      "lightSeconds": 278.452,
-      "fetchedAt": "2026-12-19T08:47:32Z"
+      "au": 0.56551201,
+      "lightSeconds": 282.193,
+      "fetchedAt": "2026-12-20T08:53:07Z"
     }
   },
   "trappist1e": {
@@ -51,6 +51,6 @@
     "massEarth": 0.692,
     "eqTempK": 249.7,
     "periodDays": 6.101013,
-    "fetchedAt": "2026-12-19T08:47:31Z"
+    "fetchedAt": "2026-12-20T08:53:06Z"
   }
 }
